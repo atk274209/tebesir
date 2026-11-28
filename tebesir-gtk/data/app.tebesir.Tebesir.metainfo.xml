@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.tebesir.Tebesir</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Tebeşir</name>
+  <summary>Akıllı tahta için yazı, çizim ve PDF defteri</summary>
+  <description>
+    <p>Pardus ETAP akıllı tahtalar için el yazısı, şekil, geometri araçları ve PDF üzerine not alma uygulaması. İnternet gerektirmez.</p>
+  </description>
+  <launchable type="desktop-id">tebesir.desktop</launchable>
+  <provides><binary>tebesir</binary></provides>
+  <releases><release version="2.0.0" date="2026-11-27"/></releases>
+</component>

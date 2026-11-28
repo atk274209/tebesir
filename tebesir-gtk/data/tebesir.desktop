@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Tebeşir
+GenericName=Akıllı Tahta Defteri
+Comment=Akıllı tahtada yazı, çizim, geometri ve PDF üzerine not alma
+Exec=tebesir %F
+Icon=tebesir
+Terminal=false
+Categories=Education;Office;Graphics;
+Keywords=tahta;kalem;not;pdf;çizim;ders;geometri;matematik;
+MimeType=application/x-tebesir;application/pdf;application/msword;application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/vnd.ms-powerpoint;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.oasis.opendocument.text;application/vnd.oasis.opendocument.presentation;
+StartupNotify=true
+StartupWMClass=tebesir
